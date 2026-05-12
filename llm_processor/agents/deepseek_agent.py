@@ -1,6 +1,20 @@
 import os
 from openai import OpenAI
 
+# 加载环境变量
+from dotenv import load_dotenv
+load_dotenv()
+
+'''
+推理参数设置：
+场景	温度
+代码生成/数学解题	0.0
+数据抽取/分析	    1.0
+通用对话	        1.3
+翻译	            1.3
+创意类写作/诗歌创作	1.5
+
+'''
 
 class DeepSeekAgent:
 
@@ -26,7 +40,7 @@ class DeepSeekAgent:
     def chat(
         self,
         prompt,
-        temperature=0.0,
+        temperature=1.3, # 通用对话设置
         max_tokens=1024,
     ):
 

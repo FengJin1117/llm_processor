@@ -1,11 +1,11 @@
-from agents.deepseek_agent import DeepSeekAgent
+from llm_processor.agents import DeepSeekAgent
 
 
 def main():
 
     agent = DeepSeekAgent()
 
-    response = agent.chat("介绍一下你自己（版本号）")
+    response = agent.chat("介绍一下你自己")
 
     print(response)
 

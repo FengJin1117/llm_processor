@@ -7,6 +7,10 @@ __pycache__/
 venv/
 .env
 
+# Package
+
+*.egg-info/
+
 # Data files
 *.csv
 *.tsv
